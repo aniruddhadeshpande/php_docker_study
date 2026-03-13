@@ -1,0 +1,30 @@
+# Local environment overrides
+.env
+!.env.example
+
+# Dependency directories
+vendor/
+node_modules/
+
+# PHP and tooling caches
+.phpunit.result.cache
+.cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Docker local overrides
+docker-compose.override.yml
+
